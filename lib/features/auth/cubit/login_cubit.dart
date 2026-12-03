@@ -1,4 +1,5 @@
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:google_sign_in/google_sign_in.dart';
 import 'package:majlis_app/features/auth/data/auth_repository.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
@@ -25,6 +26,24 @@ class LoginCubit extends Cubit<LoginState>{
     }
   }
 
+// تسجيل الدخول بحساب قوقل
+Future<void> loginWithGoogle() async {
+  emit(LoginLoading());
+  try {
+    await _repo.signInWthGoogle();
+    emit(LoginSuccess());
+  } on GoogleSignInException catch (e) {
+    if (e.code == GoogleSignInExceptionCode.canceled) {
+      emit(LoginInitial());
+    }else {
+      emit(LoginFailure("ما قدرنا ندخلك بحساب Google "));
+    }
+
+    
+  } catch (e){
+    emit(LoginFailure("صار خطأ, حاول مرة اخرى"));
+  }
+}
 
 
   // هنا سوينا سويتش لرسائل الاخطاء عشان تكون مفهومه للمستخدم 
