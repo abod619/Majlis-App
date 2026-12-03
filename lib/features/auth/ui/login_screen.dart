@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:majlis_app/theme/app_color.dart';
-import 'package:majlis_app/widget/custom_button.dart';
-import 'package:majlis_app/widget/custom_text_field.dart';
+import 'package:majlis_app/core/theme/app_color.dart';
+import 'package:majlis_app/core/widget/custom_button.dart';
+import 'package:majlis_app/core/widget/custom_text_field.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:majlis_app/features/auth/ui/login_screen.dart';
-import 'package:majlis_app/theme/app_color.dart';
+import 'package:majlis_app/core/theme/app_color.dart';
 
 void main() {
   runApp(const MyApp());
