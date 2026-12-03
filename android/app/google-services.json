@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "384570670577",
+    "project_id": "majli-app",
+    "storage_bucket": "majli-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:384570670577:android:ac766fc0cd36dc6f819850",
+        "android_client_info": {
+          "package_name": "com.example.majlis_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "384570670577-p54td7bl8jv8doj7n4rlinkk0u17qs11.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDa9250kwSP3e2Xcg0mKT29FW2InTUM3rk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "384570670577-p54td7bl8jv8doj7n4rlinkk0u17qs11.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

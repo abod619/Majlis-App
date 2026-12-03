@@ -13,7 +13,7 @@ class CustomButton extends StatelessWidget {
     this.isLoading = false,
   });
   final String text;
-  final VoidCallback onPressed;
+  final VoidCallback? onPressed;
   final ButtonType type;
   final IconData? icon;
   final bool isLoading;
